@@ -1,6 +1,7 @@
 ![Header](./images/github-header-image.png)
 
-- 🔭 I’m currently **Studying Systems and Computer Engineering at the National University of Colombia**
+- 🔭 I’m **Systems and Computer Engineer at the National University of Colombia**
+- 💻 I’m currently working at **[@dapperglobal](https://www.dapperglobal.com)**
 - 🌱 I’m currently learning **Golang**
 - 💬 Ask me about **[Chess](https://lichess.org/@/diegoramirez1312), [React](https://react.dev/)**
 
