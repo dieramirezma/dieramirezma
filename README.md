@@ -23,16 +23,7 @@
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
 </p>
-  
 
-<h2 align="center">📊 Statistics</h2>
-
-<div align="center">
-  <img height=200 align="center" src ="https://github-readme-stats.vercel.app/api?username=dieramirezma&show_icons=true&theme=aura&rank_icon=github"/>
-  <img height=200 align="center" src ="https://github-readme-stats.vercel.app/api/top-langs/?username=dieramirezma&layout=donut&theme=aura&hide=less,asp.net">
-</div>
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=dieramirezma&theme=juicyfresh&no-frame=true&row=1&&margin-w=20&no-bg=true)](https://github-profile-trophy.vercel.app/?username=dieramirezma&theme=juicyfresh&no-frame=true&row=1&&margin-w=20&no-bg=true)
 
 <h2 align="center">🚀 Some Tools & Technologies I Use</h2>
 <p align="center">
