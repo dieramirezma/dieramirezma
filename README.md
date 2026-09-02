@@ -20,12 +20,12 @@ Currently working at [Dapper](https://www.dapperglobal.com), a B2B SaaS platform
 - **Cloud & Engineering:** AWS, Docker, GitHub Actions, Vitest
 - **Additional experience:** Kubernetes, Google Kubernetes Engine (GKE), Flask
 
+<!--
+TODO: Replace the placeholders below with 3–4 verified projects. Do not publish a project until its name, description, stack, engineering details, and relevant links are confirmed.
 ## Selected Projects
 
 Selected project case studies will be added once their scope, links, and technical details are confirmed.
 
-<!--
-TODO: Replace the placeholders below with 3–4 verified projects. Do not publish a project until its name, description, stack, engineering details, and relevant links are confirmed.
 
 ### Project Name
 One-sentence description explaining what the product does.
