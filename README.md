@@ -41,4 +41,4 @@ One-sentence description explaining what the product does.
 ## Connect
 
 - [LinkedIn](https://linkedin.com/in/dieramirezma)
-- [Website (work in progress)](https://dieramirezma.dev)
+- [Website](https://dieramirezma.dev)
